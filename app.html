@@ -487,7 +487,7 @@ box.innerHTML="<p class='note'>As informações de armazenamento não estão dis
 }
 $("refst").onclick=loadStorage;
 var SP=[
-{n:"Sistema",c:"#29a9e0",h:'<div class="hd"><div class="th"></div><div><b>Este PC</b>Smart TV - Samsung<br><a>Renomear</a></div></div>',r:[["Tela","Monitores, resolução, escala"],["Som","Níveis de volume, saída, entrada, dispositivos de som"],["Armazenamento","Espaço de armazenamento, unidades, regras de configuração","go"],["Multitarefa","Ajustar janelas, áreas de trabalho, alternância de tarefas"],["Lançador Padrão","Escolha a tela inicial padrão"],["Sobre","Especificações do dispositivo e do aplicativo"]],f:"Este produto não é afiliado à Microsoft e não deve ser confundido com produtos Microsoft."},
+{n:"Sistema",c:"#29a9e0",h:'<div class="hd"><div class="th"></div><div><b>Este PC</b>Smart TV - Samsung<br>Criador: GamerrSilva<br><a>Renomear</a></div></div>',r:[["Tela","Monitores, resolução, escala"],["Som","Níveis de volume, saída, entrada, dispositivos de som"],["Armazenamento","Espaço de armazenamento, unidades, regras de configuração","go"],["Multitarefa","Ajustar janelas, áreas de trabalho, alternância de tarefas"],["Lançador Padrão","Escolha a tela inicial padrão"],["Sobre","Especificações do dispositivo e do aplicativo"]],f:"Este produto não é afiliado à Microsoft e não deve ser confundido com produtos Microsoft."},
 {n:"Bluetooth e dispositivos",c:"#1e7be0",h:'<div class="f add" tabindex="0"><b>+</b>Adicionar<br>dispositivo</div>',r:[["Bluetooth","Dispositivo detectável","t"],["Mouse","Configurar ações de clique duplo, toque duplo"],["Impressora","Configurar, visualizar ou adicionar impressora","x"],["Exibição Sem Fio","Transmitir dispositivo para uma exibição sem fio","x"]]},
 {n:"Personalizar",c:"#e8863a",h:'<div class="pvw"><div class="tp"></div><div><b style="font-size:19px">Selecione um tema</b><br><div class="f tm" id="mdark" tabindex="0"></div><div class="f tm" id="mlight" tabindex="0"></div></div></div>',r:[["Plano de Fundo","Imagem de plano de fundo, cor, apresentação de slides"],["Cores","Cor de destaque, efeitos de transparência, tema de cor"],["Iniciar","Configurar padrão e layout do Menu Iniciar"],["Barra de Tarefas","Comportamentos da barra de tarefas, itens fixados do sistema"]]},
 {n:"Aplicativos",c:"#3b8de0",r:[["Aplicativos Instalados","Visualizar e gerenciar aplicativos/web instalados"],["Instalador de Aplicativos","Instalar um aplicativo web/webView","+"],["Pacote de Ícones","Configurar pacote de ícones instalado","v"],["Explorador de Arquivos","Configurar o Explorador de Arquivos"]]},
@@ -898,7 +898,6 @@ function wake(){document.body.classList.remove("idle");clearTimeout(idleT);idleT
 document.addEventListener("keydown",wake,true);
 wake();
 $("desk").firstChild.focus();
-setTimeout(function(){toast("Atualização recebida do GitHub ✓")},800);
 </script>
 </body>
 </html>
